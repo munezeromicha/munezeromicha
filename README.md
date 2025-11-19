@@ -1,3 +1,5 @@
+![Contribution](https://github.com/munezeromicha/munezeromicha/blob/output/github-contribution-grid-snake-dark.svg)
+
 - 👋 Hi, I’m @munezeromicha
 - 👀 I’m interested in Software development
 - 🌱 I’m currently learning Computer Science
