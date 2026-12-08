@@ -1,0 +1,6 @@
+fonts/
+*.otf
+*.ttf
+*.woff
+*.woff2
+__pycache__/
